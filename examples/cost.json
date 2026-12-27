@@ -1,0 +1,21 @@
+{
+  "quantity": 10,
+  "price": 100,
+  "price_basis_quantity": 1,
+  "currency": "INR",
+  "fx_to_inr": 1,
+  "fx_date": "2026-01-01",
+  "uom": "each",
+  "freight_inr": 0,
+  "packing_inr": 0,
+  "tooling_inr": 0,
+  "other_inr": 0,
+  "customs_value_inr": 0,
+  "duty_percent": 0,
+  "import_tax_base_inr": 0,
+  "import_tax_percent": 0,
+  "recoverable_import_tax": true,
+  "sell_percent": 20,
+  "sell_basis": "markup",
+  "output_gst_percent": 0
+}
